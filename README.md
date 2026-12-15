@@ -16,4 +16,4 @@ Python and SQL are my strongest skills. I also have some experience with web dev
 
 ## Contact
 
-[LinkedIn](www.linkedin.com/in/alvin-hampton) · [Email](ahampto@iu.edu)
+[LinkedIn](https://www.linkedin.com/in/alvin-hampton) · [Email](mailto:ahampto@iu.edu)
