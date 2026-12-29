@@ -10,7 +10,7 @@ My interests include statistical modeling, machine learning, predictive analytic
 - **[CFB Win Probability](https://github.com/ahampto/CFB-Win-Probability)** — A machine learning project using 1.72 million plays to estimate win probability and visualize games through an interactive replay application.
 - **[HP-NLP](https://github.com/ahampto/HP-NLP)** — An NLP and unsupervised learning project exploring character personality profiles through interactive visualizations.
 
-See [all my repositories](https://github.com/ahampto) for more projects.
+See [all my repositories](https://github.com/ahampto?tab=repositories) for more projects.
 
 ## Technical Skills
 
