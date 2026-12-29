@@ -1,18 +1,23 @@
-# Hello, I'm Alvin 👋
+# Hello, I'm Alvin Hampton 👋
 
-I’m an MS Applied Data Science student at IU Indianapolis, focused on Sports Analytics. I’m always looking for resources and opportunities to learn new things and build my skills.
+I'm a graduate student in Applied Data Science at Indiana University Indianapolis, specializing in Sports Analytics. I also have five years of professional experience in automotive radar testing and system validation.
 
-## Projects
+My interests include statistical modeling, machine learning, predictive analytics, data engineering and sports analytics. I enjoy building projects that combine statistical analysis with practical applications.
 
-- **[QER Dashboard](https://github.com/ahampto/QER-dashboard)** — An NFL quarterback rating project with an automated data pipeline, SQL database, and website.
-- **[CFB Win Probability](https://github.com/ahampto/CFB-Win-Probability)** — A project exploring win probability in college football.
-- **[HP-NLP](https://github.com/ahampto/HP-NLP)** — A natural language processing project exploring the hidden relationships between the characters.
+## Selected Projects
+
+- **[QER Dashboard](https://github.com/ahampto/QER-dashboard)** — An original NFL quarterback evaluation metric with an automated data pipeline, statistical backtesting and interactive website.
+- **[CFB Win Probability](https://github.com/ahampto/CFB-Win-Probability)** — A machine learning project using 1.72 million plays to estimate win probability and visualize games through an interactive replay application.
+- **[HP-NLP](https://github.com/ahampto/HP-NLP)** — An NLP and unsupervised learning project exploring character personality profiles through interactive visualizations.
 
 See [all my repositories](https://github.com/ahampto) for more projects.
 
-## Skills
+## Technical Skills
 
-Python and SQL are my strongest skills. I also have some experience with web development, Tableau, and R.
+- Python, SQL, PostgreSQL
+- Machine Learning and Statistical Modeling
+- Data Engineering and Automated Pipelines
+- Data Visualization and Application Development
 
 ## Contact
 
